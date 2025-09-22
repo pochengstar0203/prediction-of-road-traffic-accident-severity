@@ -77,13 +77,16 @@ To work with this dataset and run the scripts, you’ll need:
 Download the dataset from Kaggle and place the file (.xlsx) inside a folder named data/ (or whichever path you prefer). Make sure to follow Kaggle’s terms.
 
 Install required Python packages:
-  ```bash
-  pip install -r requirements.txt
+    ```bash
+    pip install -r requirements.txt
 
 
 Run analysis notebooks or scripts. For example:
 
 jupyter notebook notebooks/accident_analysis.ipynb
+---
+
+
 
 ## Result and conclusion
 It shows that using randomforest is best model to predict this project.Furthemore,The number of casualties, the type of car accident, and driving experience are absolutely related to the severity of the car accident.
