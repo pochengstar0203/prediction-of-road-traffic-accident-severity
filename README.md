@@ -2,6 +2,7 @@
 # South Africa Road Accidents Dataset
 
 This repository contains the South Africa Road Accidents dataset from Kaggle, along with scripts, analysis, and documentation. It is intended for use in data exploration, visualization, and modeling of road traffic safety.
+you can download dataset from : https://www.kaggle.com/datasets/saurabhshahane/road-traffic-accidents
 
 ---
 
